@@ -1,13 +1,15 @@
 CC=gcc
 CFLAGS= -Wall
-SOURCE=src/main.c
 TARGET=target/main
+
+SRC=src/main.c \
+	src/help.c
 
 run: compile
 	./$(TARGET)
 
 compile:
-	$(CC) $(CFLAGS) $(SOURCE) -o $(TARGET)
+	$(CC) $(CFLAGS) $(SRC) -o $(TARGET)
 
 
 
