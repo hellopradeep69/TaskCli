@@ -1,3 +1,6 @@
 #include <stdio.h>
 
-void help() { printf("Help Under Development\n"); }
+void help() {
+  printf("Welcome To TaskCli\n");
+  printf("Help Under Development\n");
+}

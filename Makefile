@@ -3,7 +3,8 @@ CFLAGS= -Wall
 TARGET=target/main
 
 SRC=src/main.c \
-	src/help.c
+	src/help.c \
+	src/add.c
 
 run: compile
 	./$(TARGET)
