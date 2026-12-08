@@ -4,7 +4,8 @@ TARGET=target/main
 
 SRC=src/main.c \
 	src/help.c \
-	src/add.c
+	src/add.c \
+	src/view.c
 
 run: compile
 	./$(TARGET)
