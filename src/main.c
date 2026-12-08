@@ -21,7 +21,7 @@ int main(int argc, char *argv[]) {
   strncpy(username, pw->pw_name, sizeof(username) - 1);
   username[sizeof(username) - 1] = '\0';
 
-  printf("FileName:\n %s", FileName);
+  printf("FileName: %s\n", FileName);
 
   snprintf(FilePath, sizeof(FilePath), "/home/%s/.cache/%s", username,
            FileName);
@@ -34,7 +34,7 @@ int main(int argc, char *argv[]) {
   }
 
   if (argc > 1 && strcmp(argv[1], "add") == 0) {
-    add(argc, argv);
+    add(argc, argv, FilePath);
   } else {
     help();
     return 1;
